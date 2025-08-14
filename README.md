@@ -109,7 +109,7 @@ Bu API, el falı projesi ile aynı middleware sistemi kullanır:
 Token doğrulama `https://numina.polo-plus.com/api/user` servisine karşı yapılır:
 
 ```http
-GET https://numina.polo-plus.com/api/user
+GET https://xxxxx
 Authorization: Bearer YOUR_TOKEN_HERE
 ```
 
