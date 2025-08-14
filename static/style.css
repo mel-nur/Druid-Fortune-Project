@@ -1,0 +1,550 @@
+/* Druid Fortune CSS - Celtic Theme */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #2d5a27 0%, #228b22 50%, #8b4513 100%);
+    min-height: 100vh;
+    color: #333;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 40px;
+    color: white;
+}
+
+header h1 {
+    font-size: 3.5em;
+    margin-bottom: 15px;
+    text-shadow: 3px 3px 6px rgba(0,0,0,0.4);
+    background: linear-gradient(45deg, #90EE90, #daa520, #228b22);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+header p {
+    font-size: 1.3em;
+    opacity: 0.95;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+}
+
+main {
+    background: rgba(255, 255, 255, 0.97);
+    border-radius: 25px;
+    padding: 40px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+    backdrop-filter: blur(10px);
+    border: 2px solid rgba(218, 165, 32, 0.3);
+}
+
+/* Birth Date Input Section */
+.birth-date-section {
+    margin-bottom: 40px;
+}
+
+.birth-date-section input[type="date"] {
+    font-family: inherit;
+    background: white;
+    transition: all 0.3s ease;
+}
+
+.birth-date-section input[type="date"]:focus {
+    box-shadow: 0 0 0 3px rgba(218, 165, 32, 0.3);
+}
+
+.get-tree-btn, .compatibility-btn, .view-trees-btn {
+    background: linear-gradient(135deg, #228b22 0%, #2d5a27 100%);
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 25px;
+    font-size: 1.1em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 12px rgba(34, 139, 34, 0.3);
+}
+
+.get-tree-btn:hover, .compatibility-btn:hover, .view-trees-btn:hover {
+    background: linear-gradient(135deg, #daa520 0%, #cd853f 100%);
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(218, 165, 32, 0.4);
+}
+
+.get-tree-btn:disabled, .compatibility-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Tree Result Section */
+.tree-result-section {
+    margin-bottom: 40px;
+}
+
+.tree-display {
+    background: linear-gradient(135deg, rgba(144, 238, 144, 0.3) 0%, rgba(255, 248, 220, 0.3) 100%);
+    border: 2px solid rgba(218, 165, 32, 0.4);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.tree-header {
+    text-align: center;
+}
+
+.tree-details {
+    margin-top: 20px;
+}
+
+.characteristics-grid {
+    margin-top: 25px;
+}
+
+.characteristics-grid h4 {
+    color: #2d5a27;
+    font-size: 1.1em;
+    margin-bottom: 10px;
+}
+
+.characteristics-grid ul {
+    margin-left: 15px;
+}
+
+.characteristics-grid li {
+    margin-bottom: 5px;
+    color: #555;
+}
+
+/* AI Fortune Section */
+.ai-fortune-section {
+    margin-bottom: 30px;
+}
+
+.ai-fortune-text {
+    background: linear-gradient(135deg, rgba(173, 216, 230, 0.3) 0%, rgba(221, 160, 221, 0.3) 100%);
+    border: 2px solid rgba(147, 112, 219, 0.3);
+    font-family: inherit;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+}
+
+/* Compatibility Section */
+.compatibility-section {
+    margin-bottom: 30px;
+}
+
+.compatibility-result-section {
+    margin-bottom: 30px;
+}
+
+.compatibility-header {
+    margin-bottom: 25px;
+}
+
+.couples-trees {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 20px;
+}
+
+.person-tree {
+    text-align: center;
+    padding: 15px;
+    background: rgba(255, 255, 255, 0.8);
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.score-circle {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5em;
+    font-weight: bold;
+    color: white;
+    margin: 0 auto 15px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+
+.compatibility-level {
+    font-size: 1.3em;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+/* All Trees Section */
+.all-trees-section {
+    margin-top: 50px;
+}
+
+.tree-card {
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.tree-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+    border-color: #daa520;
+}
+
+.tree-card h5 {
+    color: #2d5a27;
+    font-size: 1.1em;
+    margin-bottom: 5px;
+}
+
+/* Celtic Calendar Info */
+.celtic-info {
+    background: linear-gradient(135deg, rgba(173, 216, 230, 0.3) 0%, rgba(221, 160, 221, 0.3) 100%);
+    border: 2px solid rgba(147, 112, 219, 0.3);
+    margin-top: 30px;
+}
+
+.current-tree-info {
+    text-align: center;
+}
+
+.current-tree-info .font-semibold {
+    color: #2d5a27;
+    font-size: 1.2em;
+}
+
+/* Responsive Design Updates */
+@media (max-width: 768px) {
+    .couples-trees {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .couples-trees .heart {
+        order: 2;
+        font-size: 2em;
+    }
+    
+    .characteristics-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .tree-details {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .get-tree-btn, .compatibility-btn, .view-trees-btn {
+        padding: 12px 24px;
+        font-size: 1em;
+    }
+    
+    .tree-display {
+        padding: 20px;
+    }
+    
+    .ai-fortune-text {
+        padding: 20px;
+        font-size: 1em;
+    }
+}
+
+/* Upload Area */
+.upload-area {
+    border: 3px dashed #228b22;
+    border-radius: 20px;
+    padding: 60px 40px;
+    text-align: center;
+    background: linear-gradient(135deg, rgba(144, 238, 144, 0.1) 0%, rgba(34, 139, 34, 0.1) 100%);
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.upload-area:hover {
+    border-color: #daa520;
+    background: linear-gradient(135deg, rgba(218, 165, 32, 0.1) 0%, rgba(34, 139, 34, 0.1) 100%);
+    transform: scale(1.02);
+}
+
+.upload-area.dragover {
+    border-color: #daa520;
+    background: linear-gradient(135deg, rgba(218, 165, 32, 0.2) 0%, rgba(34, 139, 34, 0.2) 100%);
+    transform: scale(1.05);
+}
+
+.upload-content h3 {
+    color: #2d5a27;
+    font-size: 1.6em;
+    margin-bottom: 15px;
+}
+
+.upload-content p {
+    color: #666;
+    margin-bottom: 25px;
+    font-size: 1.1em;
+}
+
+.upload-btn, .camera-btn, .fortune-btn, .new-reading-btn {
+    background: linear-gradient(135deg, #228b22 0%, #2d5a27 100%);
+    color: white;
+    border: none;
+    padding: 18px 35px;
+    border-radius: 30px;
+    font-size: 1.15em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 6px 12px rgba(34, 139, 34, 0.3);
+}
+
+.upload-btn:hover, .camera-btn:hover, .fortune-btn:hover, .new-reading-btn:hover {
+    background: linear-gradient(135deg, #daa520 0%, #cd853f 100%);
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(218, 165, 32, 0.4);
+}
+
+.camera-btn {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Image Preview */
+.preview-section {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.preview-section h3 {
+    color: #2d5a27;
+    margin-bottom: 25px;
+    font-size: 1.8em;
+}
+
+.image-preview {
+    position: relative;
+    display: inline-block;
+    margin-bottom: 25px;
+}
+
+.image-preview img {
+    max-width: 100%;
+    max-height: 500px;
+    border-radius: 20px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+    border: 3px solid #daa520;
+}
+
+.remove-btn {
+    position: absolute;
+    top: -12px;
+    right: -12px;
+    background: #dc2626;
+    color: white;
+    border: none;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 1.3em;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 8px rgba(220, 38, 38, 0.3);
+}
+
+.remove-btn:hover {
+    background: #b91c1c;
+    transform: scale(1.15);
+    box-shadow: 0 6px 12px rgba(220, 38, 38, 0.4);
+}
+
+.fortune-btn {
+    position: relative;
+    min-width: 250px;
+    font-size: 1.2em;
+    padding: 20px 40px;
+}
+
+.fortune-btn:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.loading-spinner {
+    animation: spin 1.5s linear infinite;
+    font-size: 1.5em;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Results */
+.result-section {
+    text-align: center;
+}
+
+.result-section h3 {
+    color: #2d5a27;
+    margin-bottom: 30px;
+    font-size: 2.2em;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+}
+
+.fortune-result {
+    background: linear-gradient(135deg, rgba(144, 238, 144, 0.3) 0%, rgba(255, 248, 220, 0.3) 100%);
+    padding: 35px;
+    border-radius: 20px;
+    margin-bottom: 25px;
+    text-align: left;
+    border: 2px solid rgba(218, 165, 32, 0.4);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.fortune-text {
+    font-size: 1.1em;
+    line-height: 1.8;
+    color: #333;
+    margin-bottom: 25px;
+    white-space: pre-wrap;
+    font-weight: 500;
+}
+
+.druid-info {
+    background: rgba(255, 255, 255, 0.8);
+    padding: 25px;
+    border-radius: 15px;
+    border-left: 5px solid #228b22;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+}
+
+.druid-info h4 {
+    color: #2d5a27;
+    margin-bottom: 15px;
+    font-size: 1.3em;
+}
+
+/* Moon Info */
+.moon-info {
+    background: linear-gradient(135deg, rgba(173, 216, 230, 0.3) 0%, rgba(221, 160, 221, 0.3) 100%);
+    padding: 25px;
+    border-radius: 20px;
+    border: 2px solid rgba(147, 112, 219, 0.3);
+    text-align: center;
+    margin-top: 30px;
+}
+
+.moon-info h4 {
+    color: #2d5a27;
+    margin-bottom: 15px;
+    font-size: 1.3em;
+}
+
+.moon-details {
+    font-size: 1.05em;
+    color: #555;
+    line-height: 1.6;
+}
+
+/* Utility Classes */
+.hidden {
+    display: none !important;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        padding: 15px;
+    }
+    
+    header h1 {
+        font-size: 2.5em;
+    }
+    
+    main {
+        padding: 25px;
+        border-radius: 20px;
+    }
+    
+    .upload-area {
+        padding: 40px 20px;
+    }
+    
+    .fortune-type-btn {
+        padding: 15px 10px;
+        font-size: 0.9em;
+    }
+    
+    .fortune-btn {
+        min-width: 200px;
+        font-size: 1.1em;
+        padding: 16px 30px;
+    }
+}
+
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 2em;
+    }
+    
+    .upload-btn, .camera-btn, .fortune-btn, .new-reading-btn {
+        padding: 14px 25px;
+        font-size: 1em;
+    }
+    
+    .fortune-result {
+        padding: 25px;
+    }
+    
+    .fortune-text {
+        font-size: 1em;
+    }
+}
+
+/* Celtic Decorative Elements */
+.celtic-border {
+    border: 3px solid #daa520;
+    border-image: linear-gradient(45deg, #daa520, #228b22, #daa520) 1;
+}
+
+/* Animation for Celtic feel */
+@keyframes celtic-glow {
+    0%, 100% { 
+        box-shadow: 0 0 10px rgba(218, 165, 32, 0.3);
+    }
+    50% { 
+        box-shadow: 0 0 20px rgba(218, 165, 32, 0.6), 0 0 30px rgba(34, 139, 34, 0.3);
+    }
+}
+
+.fortune-result:hover {
+    animation: celtic-glow 2s ease-in-out infinite;
+}
+
+/* Druid-specific styling for different fortune types */
+.nature-theme { border-left-color: #228b22; }
+.moon-theme { border-left-color: #6495ed; }
+.elements-theme { border-left-color: #ff6347; }
+.animals-theme { border-left-color: #8b4513; }
