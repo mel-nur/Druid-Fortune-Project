@@ -106,7 +106,7 @@ python server.py
 Bu API, el falı projesi ile aynı middleware sistemi kullanır:
 
 ### 1. AuthMiddleware
-Token doğrulama `https://numina.polo-plus.com/api/user` servisine karşı yapılır:
+Token doğrulama `https://xxxxx` servisine karşı yapılır:
 
 ```http
 GET https://xxxxx
